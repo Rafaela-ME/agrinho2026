@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    padding:30px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+#resultado{
+    margin-top:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+    <p>Projeto Agrinho 2026</p>
+</header>
+
+<section>
+
+<h2>Sobre o Projeto</h2>
+
+<p>
+Este site apresenta a importância da agricultura sustentável,
+unindo tecnologia, produção e preservação ambiental.
+</p>
+
+<h2>Quiz</h2>
+
+<p>Qual tecnologia monitora lavouras pelo ar?</p>
+
+<button onclick="verificar('errado')">Trator</button>
+<button onclick="verificar('certo')">Drone</button>
+<button onclick="verificar('errado')">Arado</button>
+
+<div id="resultado"></div>
+
+</section>
+
+<script>
+
+function verificar(resposta){
+
+    let resultado =
+    document.getElementById("resultado");
+
+    if(resposta === "certo"){
+
+        resultado.innerHTML =
+        "✅ Correto! O drone é utilizado para monitorar lavouras.";
+
+        resultado.style.color = "green";
+
+    }else{
+
+        resultado.innerHTML =
+        "❌ Resposta incorreta.";
+
+        resultado.style.color = "red";
+    }
+}
+
+</script>
+
+</body>
+</html>
